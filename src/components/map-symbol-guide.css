@@ -1,0 +1,21 @@
+.topology-map{container:story-map / inline-size}
+.map-symbol-guide{position:absolute;left:310px;bottom:28px;z-index:20;color:var(--text);font-size:11px}
+.map-symbol-strip{display:flex;align-items:center;gap:12px;min-height:30px;padding:3px 9px;border:1px solid var(--border);border-radius:9px;background:var(--panel);box-shadow:0 2px 8px #26392e06;white-space:nowrap}
+.map-symbol-strip>span{display:flex;align-items:center;gap:4px;color:var(--muted)}
+.map-symbol-strip b{font-family:'Segoe UI Symbol',sans-serif;font-size:13px;font-weight:600;color:var(--text)}
+.map-symbol-strip>button{padding:5px 0 5px 10px;border:0;border-left:1px solid var(--border);background:none;color:var(--accent);font:inherit;cursor:pointer}
+.map-symbol-strip>button:hover{color:var(--text)}
+.map-symbol-panel{position:absolute;left:0;bottom:calc(100% + 8px);box-sizing:border-box;width:360px;max-width:calc(100vw - 96px);max-height:min(440px,calc(100vh - 260px));overflow:auto;overscroll-behavior:contain;padding:14px 16px;border:1px solid var(--border);border-radius:11px;background:var(--panel);box-shadow:0 8px 28px #0002;outline:none}
+.map-symbol-panel header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.map-symbol-panel h3{margin:0;font-size:14px}.map-symbol-panel h4{margin:14px 0 6px;font-size:12px}
+.map-symbol-panel header button{display:grid;place-items:center;width:26px;height:26px;padding:0;border:0;border-radius:5px;background:transparent;color:var(--muted);font-size:20px;cursor:pointer}
+.map-symbol-panel header button:hover{background:var(--panel-2)}
+.map-symbol-panel p{margin:8px 0 0;color:var(--muted);font-size:11px;line-height:1.65}
+.map-symbol-panel dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:8px 0}.map-symbol-panel dt{display:flex;align-items:center;gap:7px}.map-symbol-panel dd{margin:0;color:var(--muted)}
+.symbol-line{width:24px;border-top:2px solid var(--accent)}.symbol-line.dashed{border-top-style:dashed;opacity:.5}.symbol-line.faded{opacity:.22}
+.station-symbol-meanings{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:9px;padding-top:8px;border-top:1px solid var(--border);color:var(--text)}
+.station-symbol-meanings span{display:flex;gap:5px;align-items:center}.station-symbol-meanings b{font-family:'Segoe UI Symbol',sans-serif;color:var(--accent)}
+@container story-map (max-width:1000px){.map-symbol-guide{left:auto;right:24px;bottom:74px}.map-symbol-panel{left:auto;right:0}}
+@container story-map (max-width:640px){.map-symbol-strip>span:nth-child(2),.map-symbol-strip>span:nth-child(4){display:none}}
+.topology-map[data-composing=true] .map-symbol-guide{bottom:auto;top:12px;left:310px;right:auto}.topology-map[data-composing=true] .map-symbol-panel{bottom:auto;top:calc(100% + 8px)}
+@container story-map (max-width:1000px){.topology-map[data-composing=true] .map-symbol-guide{left:auto;right:24px;top:58px}}

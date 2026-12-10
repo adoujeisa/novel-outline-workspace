@@ -1,0 +1,35 @@
+{
+  "name": "novel-outline-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地优先的小说大纲、叙事编排与故事地图工作台",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --configLoader runner",
+    "check": "tsc --noEmit -p tsconfig.app.json",
+    "build": "tsc --noEmit -p tsconfig.app.json && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner",
+    "test": "node --test --experimental-strip-types tests/workspace.test.mjs",
+    "test:browser": "node tests/workspace-browser.mjs"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.9.3",
+    "dexie": "^4.2.1",
+    "exceljs": "4.4.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright-core": "1.64.1",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.7"
+  }
+}

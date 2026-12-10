@@ -1,0 +1,29 @@
+.information-backdrop {position:fixed;inset:0;z-index:90;}
+.information-manager-scroll {min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:4px;}
+.information-manager {box-sizing:border-box;display:flex;flex-direction:column;position:fixed;right:18px;top:90px;bottom:28px;width:min(650px,calc(100vw - 36px));z-index:90;overflow:hidden;background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:14px;padding:22px;box-shadow:0 12px 55px #0004;}
+.information-manager>header {flex-shrink:0;padding-bottom:12px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.information-manager h3 {margin:5px 0 12px;}.information-manager p {line-height:1.65;white-space:pre-wrap;}
+.information-manager input,.information-manager select,.information-manager textarea,.information-entity-fields select {width:100%;min-width:0;box-sizing:border-box;}
+.information-manager .category-tabs {display:flex;flex-wrap:wrap;gap:6px;margin:16px 0;}.information-manager [aria-pressed=true] {background:#9574ae22;border-color:#9574ae;}
+.information-create {display:flex;gap:8px;margin:14px 0;}.information-create button {flex-shrink:0;}
+.information-entity-fields {display:grid;gap:12px;margin:14px 0;}.information-entity-fields label {display:grid;gap:6px;}.information-entity-fields h4 {margin:14px 0 0;}
+.information-summary {border-top:1px solid var(--border);margin-top:12px;padding-top:10px;}.information-summary small {display:block;color:var(--muted);}
+.information-echo-label {paint-order:stroke;stroke:var(--panel);stroke-width:5px;stroke-linejoin:round;pointer-events:none;}
+
+.network-dark-badge {z-index:75;max-width:calc(100% - 28px);box-sizing:border-box;flex-wrap:wrap;}
+.information-manager button,.information-manager input,.information-manager select,.information-manager textarea {border:1px solid var(--border);border-radius:6px;background:var(--panel);color:var(--text);font:inherit;padding:8px 10px;}
+.information-manager {font-size:13px;}.information-manager button {cursor:pointer;}.information-manager button:hover {border-color:#9574ae;}.information-manager button:disabled {opacity:.45;cursor:default;}.information-manager textarea {line-height:1.65;resize:vertical;}.information-manager .author-card {margin-top:12px;padding:14px;border:1px solid var(--border);border-radius:8px;}.information-manager .author-card button+button {margin-left:8px;}.information-manager .editor-record {padding:12px;border:1px solid var(--border);border-radius:8px;}.information-manager summary {cursor:pointer;line-height:1.6;}.information-manager small {color:var(--muted);line-height:1.6;}
+
+.information-entity-fields .information-checkbox{display:flex;align-items:center;gap:8px}.information-manager input[type=checkbox],.information-entity-fields input[type=checkbox]{width:auto;flex:none}
+
+.foreshadow-locations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.foreshadow-locations>div{min-width:0;padding:9px 10px;border-radius:6px;background:var(--panel-2)}
+.foreshadow-locations>div>strong{display:block;font-size:11px;color:var(--muted);margin-bottom:6px}
+.foreshadow-location+.foreshadow-location{margin-top:8px;padding-top:8px;border-top:1px solid var(--border-soft)}
+.information-manager .foreshadow-location>button{display:block;padding:0;border:0;background:none;text-align:left;color:var(--accent);overflow-wrap:anywhere;line-height:1.6}
+.foreshadow-location>small{display:block;margin-top:3px;font-size:10px}
+.foreshadow-location>p,.foreshadow-empty{font-size:12px;margin:4px 0 0!important;overflow-wrap:anywhere}
+.foreshadow-empty{color:var(--muted)}
+@media(max-width:500px){.foreshadow-locations{grid-template-columns:1fr}}
+.inspector .event-exposure-control{display:grid;gap:6px;margin-top:12px;color:var(--muted);font-size:11px}
+.inspector .event-exposure-control select{box-sizing:border-box;width:100%;min-width:0;padding:9px 30px 9px 10px;border:1px solid var(--border-soft);border-radius:6px;background:var(--panel-2);color:var(--text);font:inherit;font-size:12px}

@@ -1,0 +1,55 @@
+.foreshadow-workbench { display:flex; flex-direction:column; gap:12px; padding:22px; }
+.foreshadow-toolbar,.foreshadow-tabs,.foreshadow-filters,.foreshadow-chain-title,
+.foreshadow-review header,.foreshadow-review footer { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.foreshadow-toolbar,.foreshadow-chain-title,.foreshadow-review header { justify-content:space-between; }
+.foreshadow-toolbar h1 { margin:0; }
+.foreshadow-toolbar>div,.foreshadow-chain-title>div,.foreshadow-name,.foreshadow-event-cell { display:flex; align-items:center; gap:5px; }
+.foreshadow-toolbar button,.foreshadow-event-cell button { display:inline-flex; align-items:center; gap:5px; }
+.foreshadow-tabs { border-bottom:1px solid var(--border); padding-bottom:8px; }
+.foreshadow-tabs button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+.foreshadow-tabs>span,.foreshadow-muted,.foreshadow-grid small { color:var(--muted); font-size:11px; }
+.foreshadow-tabs>span { margin-left:auto; }
+.foreshadow-filters input { flex:1 1 190px; }
+.foreshadow-filters select { max-width:165px; font-size:12px; }
+.foreshadow-grid-scroll,.foreshadow-review-scroll { overflow:auto; border:1px solid var(--border); border-radius:6px; min-height:0; }
+.foreshadow-grid { border-collapse:separate; border-spacing:0; width:100%; text-align:left; font-size:12px; }
+.foreshadow-overview { min-width:1220px; }
+.foreshadow-nodes { min-width:1080px; }
+.foreshadow-grid th,.foreshadow-grid td { border-bottom:1px solid var(--border); padding:6px 8px; vertical-align:top; overflow-wrap:anywhere; }
+.foreshadow-grid td+td,.foreshadow-grid th+th { border-left:1px solid var(--border); }
+.foreshadow-grid thead th { position:sticky; top:0; z-index:2; background:var(--panel-2); text-align:left; font-weight:600; padding:8px; }
+.foreshadow-grid tbody tr { background:var(--panel); }
+.foreshadow-grid tbody tr:focus-within { background:var(--panel-2); }
+.foreshadow-grid td small { display:block; margin-top:3px; }
+.foreshadow-grid tbody .foreshadow-group th { background:var(--panel-2); color:var(--accent); text-align:left; }
+.foreshadow-grid input,.foreshadow-grid textarea,.foreshadow-grid select { font-size:12px; width:100%; min-width:85px; padding:4px 5px; border-color:transparent; background:transparent; }
+.foreshadow-grid input:focus,.foreshadow-grid textarea:focus,.foreshadow-grid select:focus { border-color:var(--accent); background:var(--panel-2); outline:1px solid var(--accent); }
+.foreshadow-grid textarea { resize:vertical; min-height:30px; }
+.foreshadow-grid button.foreshadow-link { border:0; color:var(--accent); background:transparent; padding:2px 3px; text-align:left; }
+.foreshadow-grid button.foreshadow-link:hover { text-decoration:underline; }
+.foreshadow-grid .foreshadow-event-cell>button:not(.foreshadow-link),.foreshadow-name>button { flex:none; padding:3px; }
+.foreshadow-name,.foreshadow-overview td:first-child { min-width:150px; }
+.foreshadow-event-cell { min-width:134px; }
+.foreshadow-event-cell select { max-width:240px; width:145px; background:var(--panel-2); }
+.foreshadow-links { display:flex; flex-wrap:wrap; gap:2px 4px; max-height:110px; overflow:auto; }
+.foreshadow-grid .foreshadow-expansion>td { padding:12px; background:var(--panel-2); }
+.foreshadow-expansion td section { border:1px solid var(--border); border-radius:5px; overflow:clip; }
+.foreshadow-expansion .foreshadow-chain-title { padding:8px; }
+.foreshadow-expansion .foreshadow-chain-title select { max-width:300px; }
+.foreshadow-expansion .foreshadow-nodes thead th { position:static; }
+.foreshadow-grid summary { cursor:pointer; color:var(--muted); margin-top:3px; }
+.foreshadow-manual { display:flex; flex-direction:column; gap:2px; }
+.foreshadow-manual button { padding:1px 4px; margin-left:3px; }
+.foreshadow-knowledge { min-width:112px; }
+.foreshadow-knowledge p { margin:4px 0 8px; white-space:pre-wrap; }
+.foreshadow-knowledge section { padding:4px; }
+.foreshadow-progress { min-width:130px; }
+.foreshadow-error,.foreshadow-progress .needs-attention { color:var(--danger,#b26d43); }
+.foreshadow-grid .foreshadow-empty { color:var(--muted); padding:16px; }
+.foreshadow-review { background:var(--panel); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:20px; width:min(1050px,92vw); max-height:88vh; display:flex; flex-direction:column; }
+.foreshadow-review h2 { margin:0; }
+.foreshadow-review p { margin:8px 0; }
+.foreshadow-review footer { justify-content:flex-end; padding-top:12px; }
+.foreshadow-review td { white-space:pre-wrap; }
+.foreshadow-review td:nth-child(n+2):nth-child(-n+4) { width:22%; }
+.foreshadow-review button:not(.primary-button) { color:var(--text); background:var(--panel-2); border:1px solid var(--border); border-radius:4px; padding:6px 9px; cursor:pointer; }

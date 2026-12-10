@@ -1,0 +1,16 @@
+.work-shelf { width:min(860px,calc(100% - 40px)); margin:0 auto; padding:clamp(28px,7vh,96px) 0 36px; }
+.work-shelf header { display:flex; gap:14px; align-items:center; }
+.work-shelf header svg { color:var(--accent); }
+.work-shelf h1 { font-size:clamp(27px,5vw,43px); letter-spacing:.02em; }
+.work-shelf h2 { margin-top:36px; font-size:19px; }
+.work-shelf-start { border:1px solid var(--border); border-radius:12px; padding:20px; background:var(--panel); }
+.work-shelf form label { display:block; font-size:13px; margin-bottom:7px; }
+.work-shelf form div,.work-shelf-actions { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.work-shelf form input { flex:1; min-width:min(100%,230px); }
+.work-shelf form button,.work-shelf-actions button { display:inline-flex; gap:6px; align-items:center; }
+.work-shelf-actions { margin-top:16px; }
+.work-shelf ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:10px; padding-left:0; list-style:none; }
+.work-shelf li button { display:flex; justify-content:space-between; align-items:center; text-align:left; width:100%; padding:14px; background:var(--panel); }
+.work-shelf li span { min-width:0; overflow-wrap:anywhere; display:grid; gap:5px; }
+.work-shelf li small,.work-shelf footer { color:var(--muted); }
+.work-shelf footer { margin-top:24px; font-size:13px; }

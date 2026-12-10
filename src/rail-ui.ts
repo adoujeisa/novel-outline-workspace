@@ -1,0 +1,9 @@
+import { projectStorage } from './local-workspace'
+import { create } from 'zustand'
+export const SAMPLE_ONLY=false
+const sessionKey='wasteland-rail-session-v1'
+function saved():Partial<Omit<RailUI,'change'|'focusRequest'>>{try{const value=JSON.parse(projectStorage.getItem(sessionKey)??'null');if(!value||!['rail','cards'].includes(value.mode)||typeof value.scope!=='string'||!['story','reading'].includes(value.order))return {};return {mode:value.mode,scope:value.scope,order:value.order,focusStage:typeof value.focusStage==='string'?value.focusStage:'',characterTags:Array.isArray(value.characterTags)?value.characterTags.filter((tag:unknown)=>typeof tag==='string'):[],annotations:['important','all','none'].includes(value.annotations)?value.annotations:'none',...Object.fromEntries(['coreOnly','untagged','causal','legacyRelations','showChildren','focusMode'].map(key=>[key,value[key]===true]))}}catch{return {}}}
+const session=saved()
+export const hasSavedRailSession=!!session.mode
+interface RailUI {mode:'rail'|'cards';scope:string;order:'story'|'reading';focusStage:string;coreOnly:boolean;characterTags:string[];untagged:boolean;causal:boolean;legacyRelations:boolean;annotations:'important'|'all'|'none';showChildren:boolean;focusRequest:number;focusMode:boolean;locateEventId:string;change:(patch:Partial<Omit<RailUI,'change'>>)=>void}
+export const useRailUI=create<RailUI>(set=>({mode:'rail',scope:'first',order:'story',focusStage:'',coreOnly:false,characterTags:[],untagged:false,causal:false,legacyRelations:false,annotations:'none',showChildren:false,focusMode:false,...session,focusRequest:0,locateEventId:'',change:patch=>set(state=>{const next={...state,locateEventId:'',...patch};try{const {change,focusRequest,locateEventId,...display}=next;projectStorage.setItem(sessionKey,JSON.stringify(display))}catch{}return next})}))

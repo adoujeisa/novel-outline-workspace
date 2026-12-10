@@ -1,0 +1,6 @@
+.map-context-menu{position:absolute;z-index:90;width:238px;max-width:calc(100% - 16px);max-height:min(350px,calc(100% - 16px));overflow:auto;box-sizing:border-box;padding:6px;border:1px solid var(--border);border-radius:9px;background:var(--panel);color:var(--text);box-shadow:var(--shadow,0 8px 28px #0003);font-size:12px}
+.map-context-menu button{box-sizing:border-box;width:100%;border:0;border-radius:5px;background:transparent;color:var(--text);text-align:left;padding:9px 10px;font:inherit;cursor:pointer}
+.map-context-menu button:hover,.map-context-menu button:focus-visible{background:var(--accent-soft)}
+.map-context-menu input{box-sizing:border-box;width:100%;border:1px solid var(--border);border-radius:5px;background:var(--canvas);color:var(--text);padding:8px;font:inherit}
+.map-context-heading{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 8px}.map-context-heading button{width:auto;padding:4px 8px}
+.map-context-list{max-height:230px;overflow:auto}.map-context-list button{display:flex;flex-direction:column;gap:3px}.map-context-list small,.map-context-menu p{color:var(--muted);font-size:11px}.map-context-menu p[role=alert]{color:var(--danger)}

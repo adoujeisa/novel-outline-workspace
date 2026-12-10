@@ -1,0 +1,1910 @@
+{
+  "format": "novel-outline-work-v1",
+  "project": {
+    "id": "tidal-post-metro-demo",
+    "title": "潮汐邮局 · 地铁图演示",
+    "schemaVersion": 2,
+    "schemaRevision": "2.0.0-temporal",
+    "updatedAt": "2026-12-10T02:06:45.447Z",
+    "volumes": [
+      {
+        "id": "CH-1",
+        "title": "第一章 · 值夜",
+        "theme": "",
+        "color": "#8a9477"
+      },
+      {
+        "id": "CH-2",
+        "title": "第二章 · 退潮",
+        "theme": "",
+        "color": "#8a9477"
+      }
+    ],
+    "volumeBoundaries": [
+      {
+        "id": "BOUND-CH-1",
+        "x": -1400,
+        "locked": true,
+        "label": "全书起点"
+      },
+      {
+        "id": "BOUND-CH-2",
+        "x": 0,
+        "locked": false,
+        "label": "第一章 · 值夜｜第二章 · 退潮"
+      },
+      {
+        "id": "BOUND-END",
+        "x": 1400,
+        "locked": false,
+        "label": "全书终点"
+      }
+    ],
+    "entities": [
+      {
+        "id": "CHAR-LIN",
+        "type": "Character",
+        "name": "林栗",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "新接手邮局，曾在港口做过夜班。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [
+          "主角"
+        ],
+        "notes": [],
+        "defaultColor": "#287c79"
+      },
+      {
+        "id": "CHAR-ZHOU",
+        "type": "Character",
+        "name": "周汐",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "渡船员，熟悉岛上的潮汐表。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [
+          "渡船"
+        ],
+        "notes": [],
+        "defaultColor": "#4f71b3"
+      },
+      {
+        "id": "CHAR-SHEN",
+        "type": "Character",
+        "name": "乔雾",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "替议事会看护旧灯塔，知道夜渡停航的真正原因。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [
+          "幕后"
+        ],
+        "notes": [],
+        "defaultColor": "#9c5292"
+      },
+      {
+        "id": "ORG-PORT",
+        "type": "Faction",
+        "name": "港务议事会",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "负责临时封航和渡口安全。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": [],
+        "defaultColor": "#b16b43"
+      },
+      {
+        "id": "LINE-FERRY",
+        "type": "Thread",
+        "name": "恢复夜渡",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "两人查明灯信号为何失效，再让夜渡复航。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": [],
+        "defaultColor": "#b89339",
+        "threadType": "plot"
+      },
+      {
+        "id": "SEC-POST",
+        "type": "Secret",
+        "name": "邮戳暗号",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "信封盖着一个不合常规的邮戳。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": [],
+        "defaultColor": "#9264b1",
+        "informationKind": "mystery",
+        "truthStatus": "authorConfirmed",
+        "truthSummary": "邮戳的缺口用于标记低潮，印章被调换导致暗号失灵。",
+        "importantEventIds": [
+          "EV-ENVELOPE",
+          "EV-PIER",
+          "EV-LOG",
+          "EV-BEACON"
+        ],
+        "firstAppearanceEventId": "EV-ENVELOPE",
+        "plannedPayoffEventId": "EV-BEACON",
+        "informationMilestones": [
+          {
+            "id": "MS-1",
+            "eventId": "EV-ENVELOPE",
+            "stage": "introduced",
+            "technique": "foreshadow",
+            "completion": "written",
+            "summary": "林栗捡到邮戳不对的信封。"
+          },
+          {
+            "id": "MS-2",
+            "eventId": "EV-PIER",
+            "stage": "progressed",
+            "technique": "clue",
+            "completion": "written",
+            "summary": "周汐认出潮位刻度。"
+          },
+          {
+            "id": "MS-3",
+            "eventId": "EV-BEACON",
+            "stage": "resolved",
+            "technique": "payoff",
+            "completion": "written",
+            "summary": "邮戳暗号在灯塔回收。"
+          }
+        ],
+        "foreshadowing": true
+      },
+      {
+        "id": "PLACE-TOWER",
+        "type": "Location",
+        "name": "旧灯塔",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "岛北的灯塔，停用多年后仍保留报潮机关。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": [],
+        "defaultColor": "#737a81"
+      },
+      {
+        "id": "ITEM-SEAL",
+        "type": "Artifact",
+        "name": "铜制邮戳",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "边缘带缺口的旧邮戳，缺口角度用来指示潮位。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": [],
+        "defaultColor": "#9a723d",
+        "holderHistory": [
+          {
+            "holderId": "CHAR-SHEN",
+            "locationId": null,
+            "fromEventId": "EV-SWAP",
+            "toEventId": "EV-SEAL",
+            "note": "乔雾取走印章。",
+            "sourceRefs": []
+          },
+          {
+            "holderId": null,
+            "locationId": "PLACE-TOWER",
+            "fromEventId": "EV-SEAL",
+            "toEventId": "EV-BEACON",
+            "note": "印章放回灯塔。",
+            "sourceRefs": []
+          },
+          {
+            "holderId": "CHAR-LIN",
+            "locationId": "PLACE-TOWER",
+            "fromEventId": "EV-BEACON",
+            "toEventId": null,
+            "note": "林栗收回印章。",
+            "sourceRefs": []
+          }
+        ]
+      },
+      {
+        "id": "PLACE-POST",
+        "type": "Location",
+        "name": "潮汐邮局",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "旧邮局靠近渡口，仍保存纸本值夜记录。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": []
+      },
+      {
+        "id": "PLACE-PIER",
+        "type": "Location",
+        "name": "北岸渡口",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "入夜后用灯信号通知渡船。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": []
+      },
+      {
+        "id": "PLACE-COUNCIL",
+        "type": "Location",
+        "name": "港务议事厅",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "议事会在这里发布临时封航通知。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [],
+        "notes": []
+      },
+      {
+        "id": "LORE-FERRY",
+        "name": "夜渡复航档案",
+        "type": "Lore",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "夜渡停航后的记录由邮局留存。\n\n复航需要两项证明：灯塔已点亮，以及值夜记录已经核对。铜制邮戳用于辨认通知的来历。\n\n这里可以回查相关场景和资料，正文是否公开旧值夜表仍由作者决定。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [
+          "夜渡",
+          "档案"
+        ],
+        "notes": [],
+        "documentKind": "article",
+        "relatedSettingIds": [
+          "PLACE-TOWER",
+          "ITEM-SEAL",
+          "ORG-PORT"
+        ],
+        "internalReferences": [
+          {
+            "id": "REF-FERRY-BEACON",
+            "target": {
+              "kind": "event",
+              "id": "EV-BEACON"
+            },
+            "label": "灯塔重新亮起"
+          }
+        ],
+        "settingSections": [
+          {
+            "id": "SEC-FERRY-CONDITIONS",
+            "title": "复航条件",
+            "body": "灯塔点亮、值夜记录核对完毕，议事会才会复核夜渡。"
+          }
+        ]
+      },
+      {
+        "id": "GRAPH-FERRY",
+        "name": "复航线索关系图",
+        "type": "Lore",
+        "aliases": [],
+        "canonStatus": "confirmed",
+        "description": "把邮戳、灯塔和开航放到一张设定关系图里。",
+        "stableTraits": [],
+        "sourceRefs": [],
+        "tags": [
+          "夜渡",
+          "档案"
+        ],
+        "notes": [],
+        "documentKind": "graph",
+        "relationGraph": {
+          "version": 1,
+          "layout": "free",
+          "nodes": [
+            {
+              "id": "NODE-SEAL",
+              "title": "铜制邮戳",
+              "target": {
+                "kind": "entity",
+                "id": "ITEM-SEAL"
+              },
+              "summary": "",
+              "notes": "",
+              "timeLabel": "",
+              "timeSectionId": null,
+              "positions": {
+                "free": {
+                  "x": 40,
+                  "y": 65
+                }
+              }
+            },
+            {
+              "id": "NODE-BEACON",
+              "title": "灯塔重新亮起",
+              "target": {
+                "kind": "event",
+                "id": "EV-BEACON"
+              },
+              "summary": "",
+              "notes": "",
+              "timeLabel": "",
+              "timeSectionId": null,
+              "positions": {
+                "free": {
+                  "x": 295,
+                  "y": 205
+                }
+              }
+            },
+            {
+              "id": "NODE-REOPEN",
+              "title": "夜渡重新开航",
+              "target": {
+                "kind": "event",
+                "id": "EV-REOPEN"
+              },
+              "summary": "",
+              "notes": "",
+              "timeLabel": "",
+              "timeSectionId": null,
+              "positions": {
+                "free": {
+                  "x": 550,
+                  "y": 65
+                }
+              }
+            }
+          ],
+          "edges": [
+            {
+              "id": "G-SEAL-BEACON",
+              "source": "NODE-SEAL",
+              "target": "NODE-BEACON",
+              "label": "用于核对",
+              "direction": "forward",
+              "certainty": "confirmed"
+            },
+            {
+              "id": "G-BEACON-REOPEN",
+              "source": "NODE-BEACON",
+              "target": "NODE-REOPEN",
+              "label": "复航前提",
+              "direction": "forward",
+              "certainty": "confirmed"
+            }
+          ],
+          "timeSections": []
+        },
+        "settingParentId": "LORE-FERRY"
+      }
+    ],
+    "events": [
+      {
+        "id": "EV-MAIL",
+        "title": "林栗接手邮局",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-1",
+        "timelinePosition": 300,
+        "orderInVolume": 2,
+        "timeLabel": "第一天 · 黄昏",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-LIN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-LIN",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-POST",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [
+          {
+            "threadId": "LINE-FERRY",
+            "prominence": "foreground",
+            "lifecycleStage": "activated"
+          }
+        ],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "suspects",
+            "after": "suspects",
+            "evidence": "林栗只知道信封来自旧柜台。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "林栗接过了旧邮局的钥匙。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "新邮局开门",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-LIN",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 2,
+            "readerTitle": "新邮局开门"
+          }
+        }
+      },
+      {
+        "id": "EV-ENVELOPE",
+        "title": "柜台下捡到信封",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-1",
+        "timelinePosition": 575,
+        "orderInVolume": 1,
+        "timeLabel": "第一天 · 入夜",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [
+          "setup"
+        ],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-LIN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-LIN",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-POST",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [
+          {
+            "threadId": "LINE-FERRY",
+            "prominence": "foreground",
+            "lifecycleStage": "activated"
+          }
+        ],
+        "setupFrom": [],
+        "payoffTo": [
+          "EV-BEACON"
+        ],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [
+          "SEC-POST"
+        ],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "unknown",
+            "after": "suspects",
+            "evidence": "邮戳的缺口和常用邮戳不同。",
+            "sourceRefs": []
+          },
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "CHAR-LIN",
+            "before": "unknown",
+            "after": "suspects",
+            "evidence": "林栗看见邮戳的缺口。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "林栗捡到一个盖着灯塔邮戳的空信封。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "一个来历不明的信封",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-LIN",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 1,
+            "readerTitle": "一个来历不明的信封"
+          }
+        }
+      },
+      {
+        "id": "EV-PIER",
+        "title": "两人在渡口碰头",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-1",
+        "timelinePosition": 865,
+        "orderInVolume": 3,
+        "timeLabel": "第一天 · 深夜",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-LIN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-LIN",
+            "role": "actor",
+            "significance": "primary"
+          },
+          {
+            "entityId": "CHAR-ZHOU",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-PIER",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [
+          {
+            "threadId": "LINE-FERRY",
+            "prominence": "foreground",
+            "lifecycleStage": "activated"
+          }
+        ],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [
+          "SEC-POST"
+        ],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "suspects",
+            "after": "knowsPartially",
+            "evidence": "周汐认出缺口是潮位刻度。",
+            "sourceRefs": []
+          },
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "CHAR-ZHOU",
+            "before": "unknown",
+            "after": "knowsPartially",
+            "evidence": "周汐从潮汐表上认出这个刻度。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "周汐发现邮戳缺口与潮汐表上的刻度一致。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "渡口上的碰面",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-LIN",
+                "mode": "physical"
+              },
+              {
+                "entityId": "CHAR-ZHOU",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [
+              [
+                "CHAR-LIN",
+                "CHAR-ZHOU"
+              ]
+            ],
+            "sourceRefs": [],
+            "readingOrder": 3,
+            "readerTitle": "渡口上的碰面"
+          }
+        }
+      },
+      {
+        "id": "EV-CLOSE",
+        "title": "议事会宣布封航",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-1",
+        "timelinePosition": 1110,
+        "orderInVolume": 4,
+        "timeLabel": "第二天 · 清晨",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-ZHOU"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-ZHOU",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [
+          {
+            "entityId": "ORG-PORT",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "locations": [
+          {
+            "entityId": "PLACE-COUNCIL",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "knowsPartially",
+            "after": "knowsPartially",
+            "evidence": "封航决定没有解释暗号。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "议事会暂时封了渡口。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "夜渡暂停通行",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-ZHOU",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 4,
+            "readerTitle": "夜渡暂停通行"
+          }
+        }
+      },
+      {
+        "id": "EV-LOG",
+        "title": "值夜表少了一页",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-2",
+        "timelinePosition": 1430,
+        "orderInVolume": 1,
+        "timeLabel": "第二天 · 下午",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-LIN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-LIN",
+            "role": "actor",
+            "significance": "primary"
+          },
+          {
+            "entityId": "CHAR-ZHOU",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-POST",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [
+          {
+            "threadId": "LINE-FERRY",
+            "prominence": "foreground",
+            "lifecycleStage": "activated"
+          }
+        ],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [
+          "SEC-POST"
+        ],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "knowsPartially",
+            "after": "knowsPartially",
+            "evidence": "值夜表缺了一页。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "值夜记录缺了记载信号的一页。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "缺了一页的值夜表",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-LIN",
+                "mode": "physical"
+              },
+              {
+                "entityId": "CHAR-ZHOU",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [
+              [
+                "CHAR-LIN",
+                "CHAR-ZHOU"
+              ]
+            ],
+            "sourceRefs": [],
+            "readingOrder": 1,
+            "readerTitle": "缺了一页的值夜表"
+          }
+        }
+      },
+      {
+        "id": "EV-BEACON",
+        "title": "灯塔重新亮起",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-2",
+        "timelinePosition": 1730,
+        "orderInVolume": 2,
+        "timeLabel": "第二天 · 入夜",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "climax",
+        "povEntityIds": [
+          "CHAR-LIN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-LIN",
+            "role": "actor",
+            "significance": "primary"
+          },
+          {
+            "entityId": "CHAR-ZHOU",
+            "role": "actor",
+            "significance": "primary"
+          },
+          {
+            "entityId": "CHAR-SHEN",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-TOWER",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [
+          {
+            "entityId": "ITEM-SEAL",
+            "role": "used",
+            "significance": "primary"
+          }
+        ],
+        "threads": [
+          {
+            "threadId": "LINE-FERRY",
+            "prominence": "foreground",
+            "lifecycleStage": "paidOff"
+          }
+        ],
+        "setupFrom": [
+          "EV-ENVELOPE"
+        ],
+        "payoffTo": [],
+        "revealsSecretIds": [
+          "SEC-POST"
+        ],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "knowsPartially",
+            "after": "knowsConfirmed",
+            "evidence": "林栗对照原邮戳和完整值夜表，确认缺口代表低潮。",
+            "sourceRefs": []
+          },
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "CHAR-LIN",
+            "before": "suspects",
+            "after": "knowsConfirmed",
+            "evidence": "林栗把原印章和潮表并排核对。",
+            "sourceRefs": []
+          },
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "CHAR-ZHOU",
+            "before": "knowsPartially",
+            "after": "knowsConfirmed",
+            "evidence": "周汐亲眼看到报潮信号得到验证。",
+            "sourceRefs": []
+          },
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "AUTHOR",
+            "before": "knowsConfirmed",
+            "after": "knowsConfirmed",
+            "evidence": "乔雾调换过邮戳；缺口的含义是低潮。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "三人对照旧潮表，恢复了灯塔信号和铜制邮戳的约定。",
+        "authorTruth": "乔雾调换邮戳是为了避免误航，后来又用缺页引导林栗找回正确的印章。",
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [
+          "此处需要让读者看到值夜表完整内容吗？"
+        ],
+        "sourceRefs": [
+          {
+            "file": "潮汐邮局 · 虚构演示",
+            "anchor": "第二章 · 灯塔的暗号",
+            "evidenceType": "userConfirmed"
+          }
+        ],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "灯塔重新亮起",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-LIN",
+                "mode": "physical"
+              },
+              {
+                "entityId": "CHAR-ZHOU",
+                "mode": "physical"
+              },
+              {
+                "entityId": "CHAR-SHEN",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [
+              [
+                "CHAR-LIN",
+                "CHAR-ZHOU",
+                "CHAR-SHEN"
+              ]
+            ],
+            "sourceRefs": [],
+            "readingOrder": 2,
+            "readerTitle": "灯塔重新亮起"
+          }
+        }
+      },
+      {
+        "id": "EV-REOPEN",
+        "title": "夜渡重新开航",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-2",
+        "timelinePosition": 2030,
+        "orderInVolume": 3,
+        "timeLabel": "第二天 · 夜潮",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "draft",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-ZHOU"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-ZHOU",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [
+          {
+            "entityId": "ORG-PORT",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "locations": [
+          {
+            "entityId": "PLACE-PIER",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [
+          {
+            "threadId": "LINE-FERRY",
+            "prominence": "foreground",
+            "lifecycleStage": "activated"
+          }
+        ],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [
+          {
+            "secretId": "SEC-POST",
+            "subjectId": "READER",
+            "before": "knowsConfirmed",
+            "after": "knowsConfirmed",
+            "evidence": "渡船按照恢复后的信号发船。",
+            "sourceRefs": []
+          }
+        ],
+        "stateChanges": [],
+        "observableOutcome": "港务议事会按新信号恢复夜渡。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "onstage",
+        "readerVisibleSummary": "夜渡复航",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-ZHOU",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 3,
+            "readerTitle": "夜渡复航"
+          }
+        }
+      },
+      {
+        "id": "EV-SWAP",
+        "title": "乔雾调换铜制邮戳",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-1",
+        "timelinePosition": 450,
+        "orderInVolume": 5,
+        "timeLabel": "第一天 · 黄昏前",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "note",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-SHEN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-SHEN",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-POST",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [
+          {
+            "entityId": "ITEM-SEAL",
+            "role": "used",
+            "significance": "primary"
+          }
+        ],
+        "threads": [],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [],
+        "stateChanges": [],
+        "observableOutcome": "为了避免船只误判潮位，乔雾暂时拿走旧邮戳，用缺口完全不同的一枚替代。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "offstage",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-SHEN",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 5
+          }
+        }
+      },
+      {
+        "id": "EV-HIDE",
+        "title": "乔雾藏起旧值夜表",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-1",
+        "timelinePosition": 780,
+        "orderInVolume": 6,
+        "timeLabel": "第一天 · 深夜前",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "note",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-SHEN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-SHEN",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-TOWER",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [],
+        "threads": [],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [],
+        "stateChanges": [],
+        "observableOutcome": "乔雾把值夜表锁进灯塔，留下缺页让后来的人追查。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "offstage",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-SHEN",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 6
+          }
+        }
+      },
+      {
+        "id": "EV-SEAL",
+        "title": "乔雾把印章送回灯塔",
+        "granularity": "scene",
+        "parentEventId": null,
+        "childEventIds": [],
+        "volumeId": "CH-2",
+        "timelinePosition": 1460,
+        "orderInVolume": 4,
+        "timeLabel": "第二天 · 黄昏",
+        "existenceStatus": "confirmed",
+        "placementStatus": "movable",
+        "writingStatus": "note",
+        "detailStability": "low",
+        "structuralRoles": [],
+        "dramaticFunctions": [],
+        "intensity": "minor",
+        "povEntityIds": [
+          "CHAR-SHEN"
+        ],
+        "participants": [
+          {
+            "entityId": "CHAR-SHEN",
+            "role": "actor",
+            "significance": "primary"
+          }
+        ],
+        "factions": [],
+        "locations": [
+          {
+            "entityId": "PLACE-TOWER",
+            "role": "setting",
+            "significance": "primary"
+          }
+        ],
+        "rulesUsed": [],
+        "abilitiesUsed": [],
+        "artifactsUsed": [
+          {
+            "entityId": "ITEM-SEAL",
+            "role": "used",
+            "significance": "primary"
+          }
+        ],
+        "threads": [],
+        "setupFrom": [],
+        "payoffTo": [],
+        "revealsSecretIds": [],
+        "hidesSecretIds": [],
+        "knowledgeChanges": [],
+        "stateChanges": [],
+        "observableOutcome": "乔雾将原铜制邮戳放回旧灯塔的桌面。",
+        "authorTruth": null,
+        "publicInterpretations": [],
+        "changesSummary": [],
+        "unresolvedQuestions": [],
+        "sourceRefs": [],
+        "notes": [],
+        "tags": [],
+        "volumeLocked": false,
+        "narrativeExposure": "offstage",
+        "legacyData": {
+          "narrativeEvidenceV1": {
+            "timeStatus": "relative",
+            "presence": [
+              {
+                "entityId": "CHAR-SHEN",
+                "mode": "physical"
+              }
+            ],
+            "coPresent": [],
+            "sourceRefs": [],
+            "readingOrder": 4
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "EDGE-TRUST",
+        "sourceId": "CHAR-ZHOU",
+        "targetId": "CHAR-LIN",
+        "relationType": "trusts",
+        "label": "同意一起恢复夜渡",
+        "validFromEventId": "EV-PIER",
+        "validToEventId": null,
+        "confidence": "confirmed",
+        "sourceRefs": [],
+        "notes": []
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "DECISION-REOPEN",
+        "title": "复航前要不要公开旧值夜表？",
+        "relatedEntityIds": [
+          "ORG-PORT"
+        ],
+        "relatedEventIds": [
+          "EV-REOPEN",
+          "EV-LOG"
+        ],
+        "relatedBoundaryIds": [],
+        "relatedFields": [],
+        "options": [
+          {
+            "id": "OPTION-TABLE",
+            "label": "方案 A",
+            "description": "在开航公告时公开缺页的记录。",
+            "sourceRefs": []
+          },
+          {
+            "id": "OPTION-LETTER",
+            "label": "方案 B",
+            "description": "保留到卷末，以邮局留存的副本交代。",
+            "sourceRefs": []
+          }
+        ],
+        "currentLeaning": null,
+        "resolved": false,
+        "resolutionNote": null,
+        "sourceRefs": []
+      }
+    ],
+    "savedViews": [],
+    "collapsedEventIds": [],
+    "legacyData": {
+      "narrativeEvidenceV1": {
+        "relations": [
+          {
+            "id": "REL-1",
+            "from": "EV-MAIL",
+            "to": "EV-ENVELOPE",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "plot:LINE-FERRY",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-2",
+            "from": "EV-ENVELOPE",
+            "to": "EV-PIER",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "plot:LINE-FERRY",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-3",
+            "from": "EV-PIER",
+            "to": "EV-LOG",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "plot:LINE-FERRY",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-4",
+            "from": "EV-LOG",
+            "to": "EV-BEACON",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "plot:LINE-FERRY",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-5",
+            "from": "EV-BEACON",
+            "to": "EV-REOPEN",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "plot:LINE-FERRY",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-6",
+            "from": "EV-MAIL",
+            "to": "EV-ENVELOPE",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-LIN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-7",
+            "from": "EV-ENVELOPE",
+            "to": "EV-PIER",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-LIN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-8",
+            "from": "EV-PIER",
+            "to": "EV-LOG",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-LIN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-9",
+            "from": "EV-LOG",
+            "to": "EV-BEACON",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-LIN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-10",
+            "from": "EV-PIER",
+            "to": "EV-CLOSE",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-ZHOU",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-11",
+            "from": "EV-CLOSE",
+            "to": "EV-LOG",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-ZHOU",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-12",
+            "from": "EV-LOG",
+            "to": "EV-BEACON",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-ZHOU",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-13",
+            "from": "EV-BEACON",
+            "to": "EV-REOPEN",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-ZHOU",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-14",
+            "from": "EV-SWAP",
+            "to": "EV-HIDE",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-SHEN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-15",
+            "from": "EV-HIDE",
+            "to": "EV-SEAL",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-SHEN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-16",
+            "from": "EV-SEAL",
+            "to": "EV-BEACON",
+            "type": "before",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "character:CHAR-SHEN",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-17",
+            "from": "EV-CLOSE",
+            "to": "EV-REOPEN",
+            "type": "before",
+            "note": "停航决定最终由议事会解除。",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "faction:ORG-PORT",
+            "mapPresentation": "route",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-18",
+            "from": "EV-ENVELOPE",
+            "to": "EV-PIER",
+            "type": "foreshadows",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "hidden",
+            "mapCreated": true,
+            "routeId": "secret:SEC-POST",
+            "mapPresentation": "association",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-19",
+            "from": "EV-PIER",
+            "to": "EV-LOG",
+            "type": "foreshadows",
+            "note": "",
+            "status": "confirmed",
+            "displayStyle": "hidden",
+            "mapCreated": true,
+            "routeId": "secret:SEC-POST",
+            "mapPresentation": "association",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-20",
+            "from": "EV-ENVELOPE",
+            "to": "EV-BEACON",
+            "type": "paysOff",
+            "note": "第一章不起眼的邮戳缺口，在灯塔得到解释。",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "secret:SEC-POST",
+            "mapPresentation": "association",
+            "informationRole": "setupPayoff",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-21",
+            "from": "EV-HIDE",
+            "to": "EV-LOG",
+            "type": "foreshadows",
+            "note": "幕后收走值夜表，正文只先发现缺页。",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "routeId": "secret:SEC-POST",
+            "mapPresentation": "association",
+            "informationRole": "offstageOnstage",
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-22",
+            "from": "EV-CLOSE",
+            "to": "EV-REOPEN",
+            "type": "causes",
+            "note": "确认新的报潮信号后，议事会决定解除临时封航。",
+            "status": "confirmed",
+            "displayStyle": "clear",
+            "mapCreated": true,
+            "sourceRefs": []
+          },
+          {
+            "id": "REL-23",
+            "from": "EV-LOG",
+            "to": "EV-SEAL",
+            "type": "parallel",
+            "note": "林栗找值夜表时，乔雾正在归还邮戳。",
+            "status": "draft",
+            "displayStyle": "planned",
+            "mapCreated": true,
+            "sourceRefs": []
+          }
+        ],
+        "appliedPackages": [],
+        "mapConnections": "explicit",
+        "explicitAssociations": true
+      }
+    },
+    "foreshadowBoard": {
+      "rows": [
+        {
+          "id": "ROW-SEAL",
+          "title": "邮戳暗号",
+          "kind": "foreshadow"
+        },
+        {
+          "id": "ROW-FERRY",
+          "title": "恢复夜渡",
+          "kind": "story"
+        }
+      ],
+      "periods": [
+        {
+          "id": "period:earlier",
+          "title": "正文之前"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "PLAN-A",
+          "title": "乔雾调换印章",
+          "note": "",
+          "timeLabel": "",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "shape": "rectangle",
+          "color": "#278077",
+          "links": [
+            {
+              "id": "PLAN-A-link",
+              "kind": "internal",
+              "target": {
+                "kind": "event",
+                "id": "EV-SWAP"
+              }
+            }
+          ],
+          "placement": {
+            "rowId": "ROW-SEAL",
+            "columnId": "period:earlier"
+          }
+        },
+        {
+          "id": "PLAN-B",
+          "title": "读者看见异常邮戳",
+          "note": "",
+          "timeLabel": "",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "shape": "rectangle",
+          "color": "#278077",
+          "links": [
+            {
+              "id": "PLAN-B-link",
+              "kind": "internal",
+              "target": {
+                "kind": "event",
+                "id": "EV-ENVELOPE"
+              }
+            }
+          ],
+          "placement": {
+            "rowId": "ROW-SEAL",
+            "columnId": "chapter:CH-1"
+          }
+        },
+        {
+          "id": "PLAN-C",
+          "title": "在灯塔揭晓暗号",
+          "note": "",
+          "timeLabel": "",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "shape": "rectangle",
+          "color": "#278077",
+          "links": [
+            {
+              "id": "PLAN-C-link",
+              "kind": "internal",
+              "target": {
+                "kind": "event",
+                "id": "EV-BEACON"
+              }
+            }
+          ],
+          "placement": {
+            "rowId": "ROW-SEAL",
+            "columnId": "chapter:CH-2"
+          }
+        },
+        {
+          "id": "PLAN-FERRY-STOP",
+          "title": "议事会封航",
+          "note": "夜渡暂停，复航还要核对旧值夜表。",
+          "timeLabel": "",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "shape": "rectangle",
+          "color": "#976643",
+          "links": [
+            {
+              "id": "PLAN-FERRY-STOP-link",
+              "kind": "internal",
+              "target": {
+                "kind": "event",
+                "id": "EV-CLOSE"
+              }
+            }
+          ],
+          "placement": {
+            "rowId": "ROW-FERRY",
+            "columnId": "chapter:CH-1"
+          }
+        },
+        {
+          "id": "PLAN-FERRY-REOPEN",
+          "title": "恢复夜渡通行",
+          "note": "灯塔重新亮起后交代复航结果。",
+          "timeLabel": "",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "shape": "rectangle",
+          "color": "#976643",
+          "links": [
+            {
+              "id": "PLAN-FERRY-REOPEN-link",
+              "kind": "internal",
+              "target": {
+                "kind": "event",
+                "id": "EV-REOPEN"
+              }
+            }
+          ],
+          "placement": {
+            "rowId": "ROW-FERRY",
+            "columnId": "chapter:CH-2"
+          }
+        },
+        {
+          "id": "PLAN-FERRY-CROWD",
+          "title": "复航时谁先登船？",
+          "note": "构思：未定是林栗还是陌生乘客。先不用新建事件。",
+          "timeLabel": "",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "shape": "rectangle",
+          "color": "#976643",
+          "links": [],
+          "placement": {
+            "rowId": "ROW-FERRY",
+            "columnId": "pending"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "PLAN-AB",
+          "from": "PLAN-A",
+          "to": "PLAN-B",
+          "kind": "offstage",
+          "label": ""
+        },
+        {
+          "id": "PLAN-BC",
+          "from": "PLAN-B",
+          "to": "PLAN-C",
+          "kind": "setup",
+          "label": "伏笔回收"
+        },
+        {
+          "id": "PLAN-FERRY-AB",
+          "from": "PLAN-FERRY-STOP",
+          "to": "PLAN-FERRY-REOPEN",
+          "kind": "before",
+          "label": "停航 → 复航"
+        },
+        {
+          "id": "PLAN-FERRY-CROSS",
+          "from": "PLAN-C",
+          "to": "PLAN-FERRY-REOPEN",
+          "kind": "related",
+          "label": "共用复航线索"
+        }
+      ]
+    }
+  },
+  "snapshots": [],
+  "workspace": {
+    "wasteland-topology-layout-v1": "{\"tidal-post-metro-demo\":{\"current\":{\"spacing\":240,\"positions\":{\"story:EV-MAIL\":{\"x\":300,\"y\":270},\"reading:EV-MAIL\":{\"x\":575,\"y\":270},\"story:EV-ENVELOPE\":{\"x\":575,\"y\":270},\"reading:EV-ENVELOPE\":{\"x\":300,\"y\":270},\"story:EV-PIER\":{\"x\":865,\"y\":432},\"reading:EV-PIER\":{\"x\":865,\"y\":432},\"story:EV-CLOSE\":{\"x\":1110,\"y\":220},\"reading:EV-CLOSE\":{\"x\":1110,\"y\":220},\"story:EV-LOG\":{\"x\":1430,\"y\":425},\"reading:EV-LOG\":{\"x\":1430,\"y\":425},\"story:EV-BEACON\":{\"x\":1730,\"y\":305},\"reading:EV-BEACON\":{\"x\":1730,\"y\":305},\"story:EV-REOPEN\":{\"x\":2030,\"y\":305},\"reading:EV-REOPEN\":{\"x\":2030,\"y\":305},\"story:EV-SWAP\":{\"x\":450,\"y\":670},\"reading:EV-SWAP\":{\"x\":450,\"y\":670},\"story:EV-HIDE\":{\"x\":780,\"y\":720},\"reading:EV-HIDE\":{\"x\":780,\"y\":720},\"story:EV-SEAL\":{\"x\":1460,\"y\":675},\"reading:EV-SEAL\":{\"x\":1460,\"y\":675}},\"annotations\":{},\"routeOrder\":[\"character:CHAR-LIN\",\"character:CHAR-ZHOU\",\"character:CHAR-SHEN\"],\"darkBoundaryY\":570,\"darkAreaX\":160,\"darkAreaSize\":{\"width\":1910,\"height\":280},\"eventRegions\":{\"EV-SWAP\":\"dark\",\"EV-HIDE\":\"dark\",\"EV-SEAL\":\"dark\"},\"backgroundColor\":\"#f8f8f4\",\"chapterBackgrounds\":{\"CH-1\":\"#f4f7f8\",\"CH-2\":\"#f2f7f1\"}},\"saved\":{\"spacing\":240,\"positions\":{\"story:EV-MAIL\":{\"x\":300,\"y\":270},\"reading:EV-MAIL\":{\"x\":575,\"y\":270},\"story:EV-ENVELOPE\":{\"x\":575,\"y\":270},\"reading:EV-ENVELOPE\":{\"x\":300,\"y\":270},\"story:EV-PIER\":{\"x\":865,\"y\":432},\"reading:EV-PIER\":{\"x\":865,\"y\":432},\"story:EV-CLOSE\":{\"x\":1110,\"y\":220},\"reading:EV-CLOSE\":{\"x\":1110,\"y\":220},\"story:EV-LOG\":{\"x\":1430,\"y\":425},\"reading:EV-LOG\":{\"x\":1430,\"y\":425},\"story:EV-BEACON\":{\"x\":1730,\"y\":305},\"reading:EV-BEACON\":{\"x\":1730,\"y\":305},\"story:EV-REOPEN\":{\"x\":2030,\"y\":305},\"reading:EV-REOPEN\":{\"x\":2030,\"y\":305},\"story:EV-SWAP\":{\"x\":450,\"y\":670},\"reading:EV-SWAP\":{\"x\":450,\"y\":670},\"story:EV-HIDE\":{\"x\":780,\"y\":720},\"reading:EV-HIDE\":{\"x\":780,\"y\":720},\"story:EV-SEAL\":{\"x\":1460,\"y\":675},\"reading:EV-SEAL\":{\"x\":1460,\"y\":675}},\"annotations\":{},\"routeOrder\":[\"character:CHAR-LIN\",\"character:CHAR-ZHOU\",\"character:CHAR-SHEN\"],\"darkBoundaryY\":570,\"darkAreaX\":160,\"darkAreaSize\":{\"width\":1910,\"height\":280},\"eventRegions\":{\"EV-SWAP\":\"dark\",\"EV-HIDE\":\"dark\",\"EV-SEAL\":\"dark\"},\"backgroundColor\":\"#f8f8f4\",\"chapterBackgrounds\":{\"CH-1\":\"#f4f7f8\",\"CH-2\":\"#f2f7f1\"}}}}",
+    "wasteland-rail-session-v1": "{\"mode\":\"rail\",\"scope\":\"all\",\"order\":\"story\",\"annotations\":\"none\"}",
+    "wasteland-author-ideas-v3": "[{\"id\":\"IDEA-BELL\",\"title\":\"迟到的一声渡铃\",\"group\":\"未归位场景\",\"text\":\"有人提着空信袋站在退潮后的岸边。先记画面，等确定叙事作用再决定放在哪一卷。\",\"createdAt\":\"2026-12-10T08:00:00.000Z\"},{\"id\":\"IDEA-EMPTY\",\"title\":\"寄不出的信\",\"group\":\"未归位场景\",\"text\":\"复航当天，多出一封收件人已经离港的信。可能成为补充场景。\",\"createdAt\":\"2026-12-10T08:03:00.000Z\"},{\"id\":\"IDEA-LINE\",\"title\":\"海雾中的一句话\",\"group\":\"台词与意象\",\"text\":\"「渡船从没忘记怎么回来。」\",\"createdAt\":\"2026-12-10T08:04:00.000Z\"}]"
+  }
+}

@@ -1,0 +1,8 @@
+.map-background-control{padding:0 0 16px;margin-bottom:14px;border-bottom:1px solid var(--border-soft)}
+.background-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.background-heading strong{font-size:12px}.map-popover-content .background-heading button{border:0;padding:4px;color:var(--muted)}
+.background-color-row{display:flex;gap:8px}.background-color-row input:not([type=color]),.background-rgb input{min-width:0;width:100%;padding:7px 8px;border:1px solid var(--border);border-radius:6px;background:var(--panel-2);color:var(--text);font:inherit;box-sizing:border-box}.background-color-row input[type=color]{flex:none;width:40px;height:33px;border:1px solid var(--border);padding:3px;border-radius:6px;background:var(--panel)}
+.background-rgb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.background-rgb label{display:grid;grid-template-columns:12px 1fr;align-items:center;gap:4px;color:var(--muted);font-size:11px}.map-background-control small{display:block;color:var(--danger);margin-top:8px}
+.background-scope-hint{margin:0 0 10px;color:var(--muted);font-size:11px}
+.network-module-background{fill:var(--module-background);stroke:color-mix(in srgb,var(--module-muted) 16%,transparent);stroke-width:1;vector-effect:non-scaling-stroke}
+:root .app-shell .network-station.in-module-region .network-caption{color:var(--module-label);text-shadow:0 1px 3px var(--module-background),1px 0 3px var(--module-background)}
+:root .app-shell .network-station.in-module-region .network-caption small{color:var(--module-muted)}

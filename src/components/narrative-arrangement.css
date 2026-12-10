@@ -1,0 +1,252 @@
+.narrative-arrangement {
+  --arrangement-label-width: 150px;
+  --arrangement-cell-width: 172px;
+  --arrangement-heading-height: 29px;
+  min-width: 0;
+}
+.arrangement-toolbar, .arrangement-toolbar nav, .arrangement-pick,
+.arrangement-editor header, .arrangement-editor footer, .arrangement-editor-links > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.arrangement-toolbar { align-items: flex-start; margin-bottom: 10px; gap: 8px 12px; }
+.arrangement-toolbar nav { flex: 1 1 570px; }
+.arrangement-toolbar nav button { white-space: nowrap; padding: 4px 7px; }
+.author-page .arrangement-add-row { display: inline-flex; align-items: center; gap: 4px; }
+.arrangement-pick { color: var(--accent); padding-bottom: 8px; font-size: 13px; }
+.arrangement-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.arrangement-scroll {
+  flex: 1;
+  min-width: 0;
+  min-height: 250px;
+  max-height: max(250px, calc(100dvh - 240px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  scrollbar-width: thin;
+  scroll-padding-inline-start: var(--arrangement-label-width);
+  scroll-padding-block-start: calc(2 * var(--arrangement-heading-height));
+}
+.arrangement-sheet {
+  position: relative;
+  width: calc(var(--arrangement-label-width) + var(--arrangement-columns) * var(--arrangement-cell-width));
+  /* Reserve enough scroll range to bring the final column next to the fixed labels. */
+  margin-right: max(0px, calc(100cqw - var(--arrangement-label-width) - var(--arrangement-cell-width)));
+}
+.arrangement-scroll { container-type: inline-size; }
+.arrangement-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+.arrangement-name-col { width: var(--arrangement-label-width); }
+.arrangement-sheet th, .arrangement-sheet td {
+  box-sizing: border-box;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.arrangement-sheet thead th {
+  height: var(--arrangement-heading-height);
+  background: var(--panel);
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.arrangement-sheet thead tr:nth-child(2) th { top: var(--arrangement-heading-height); }
+.arrangement-sheet .arrangement-era { text-align: left; }
+.arrangement-era span { position: sticky; left: calc(var(--arrangement-label-width) + 10px); margin-left: 10px; }
+.arrangement-sheet .arrangement-row-label {
+  position: sticky;
+  left: 0;
+  background: var(--panel);
+  z-index: 3;
+  text-align: left;
+}
+.arrangement-sheet thead .arrangement-row-label { padding-left: 10px; z-index: 5; }
+.arrangement-sheet tbody td { padding: 6px 12px; vertical-align: middle; height: 67px; }
+.arrangement-sheet tbody td[data-drop-active='true'] {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+.arrangement-sheet tbody tr[data-row-drop='above'] > * { box-shadow: inset 0 2px var(--accent); }
+.arrangement-sheet tbody tr[data-row-drop='below'] > * { box-shadow: inset 0 -2px var(--accent); }
+.arrangement-row-controls { display: flex; align-items: center; min-width: 0; }
+.author-page .arrangement-row-handle {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 23px;
+  height: 28px;
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+  cursor: grab;
+}
+.arrangement-sheet .arrangement-pending {
+  background: color-mix(in srgb, var(--panel) 72%, var(--panel-2));
+  border-left: 2px solid var(--border);
+}
+.arrangement-cell { display: grid; gap: 5px; justify-items: center; }
+.arrangement-cell > button { position: relative; z-index: 2; }
+.author-page .arrangement-row-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  min-width: 0;
+  padding: 7px 9px;
+  background: transparent;
+  border-color: transparent;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.arrangement-row-name svg { flex: none; color: var(--muted); }
+.arrangement-row-name small { display: block; margin-top: 3px; color: var(--muted); }
+.author-page .arrangement-card {
+  width: 100%;
+  border-left: 3px solid var(--arrangement-row-color);
+  background: color-mix(in srgb, var(--arrangement-row-color) 11%, var(--panel));
+  text-align: left;
+  padding: 5px 7px;
+  overflow-wrap: anywhere;
+}
+.author-page .arrangement-card[draggable='true'] { cursor: grab; }
+.arrangement-move-confirm footer .primary-button {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--panel);
+}
+.arrangement-card strong, .arrangement-card span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.arrangement-card span { color: var(--muted); margin-top: 3px; font-size: 11px; }
+.author-page .arrangement-card[data-connected='true'] { border-color: var(--arrangement-row-color); }
+.author-page .arrangement-card[aria-pressed='true'] { outline: 1px solid var(--arrangement-row-color); }
+.author-page .arrangement-add-card {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 24px;
+  padding: 0;
+  border-color: transparent;
+  border-radius: 4px;
+  color: var(--muted);
+  background: transparent;
+}
+.author-page .arrangement-card + .arrangement-add-card {
+  justify-self: start;
+  margin-top: -2px;
+}
+.author-page .arrangement-add-card:only-child::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  pointer-events: none;
+  z-index: -1;
+}
+.author-page .arrangement-add-card:enabled:is(:hover, :focus-visible) {
+  color: var(--accent);
+  border-color: transparent;
+}
+.author-page .arrangement-add-card:only-child:enabled:is(:hover, :focus-visible)::before {
+  background: color-mix(in srgb, var(--accent) 20%, transparent);
+}
+.author-page .arrangement-card + .arrangement-add-card:enabled:is(:hover, :focus-visible) {
+  border-color: var(--border);
+  background: var(--panel);
+}
+.arrangement-connections {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  overflow: visible;
+}
+.arrangement-connections > path {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.4px;
+  opacity: .48;
+}
+.arrangement-connections > path[data-connected='true'] {
+  stroke: var(--accent);
+  stroke-width: 2px;
+  opacity: 1;
+}
+.arrangement-editor {
+  flex: 0 0 clamp(245px, 26%, 345px);
+  min-width: 0;
+  max-height: max(270px, calc(100dvh - 240px));
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 12px;
+  background: var(--panel);
+}
+.arrangement-editor header { margin-bottom: 10px; justify-content: space-between; }
+.arrangement-editor h2 { margin: 0; font-size: 15px; }
+.arrangement-editor header button { display: grid; place-items: center; padding: 4px; }
+.arrangement-editor form, .arrangement-editor label, .arrangement-editor-links { display: grid; gap: 7px; }
+.arrangement-editor label { font-size: 12px; color: var(--muted); gap: 4px; min-width: 0; }
+.arrangement-editor input, .arrangement-editor textarea, .arrangement-editor select { min-width: 0; width: 100%; }
+.arrangement-editor textarea { resize: vertical; }
+.arrangement-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.arrangement-event-fields { display: grid; gap: 5px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.arrangement-event-fields legend { padding: 0 0 4px; font-size: 12px; color: var(--muted); }
+.arrangement-event-list { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
+.arrangement-event-field { display: flex; align-items: stretch; gap: 5px; }
+.arrangement-event-field > :first-child { flex: 1; min-width: 0; text-align: left; overflow-wrap: anywhere; }
+.arrangement-event-field > span { align-self: center; font-size: 12px; }
+.arrangement-event-field > button:last-child { display: grid; place-items: center; flex: none; padding: 4px; }
+.arrangement-event-field .arrangement-event-link svg { flex: none; }
+.arrangement-editor footer { margin-top: 3px; }
+.arrangement-editor-links { border-top: 1px solid var(--border); padding-top: 8px; margin-top: 10px; }
+.arrangement-editor-links > button, .arrangement-event-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-self: start;
+}
+.arrangement-editor-links > div { flex-wrap: nowrap; }
+.arrangement-editor-links > div > button:first-child {
+  flex: 1;
+  text-align: left;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  .narrative-arrangement { --arrangement-label-width: 105px; --arrangement-cell-width: 145px; }
+  .arrangement-body { flex-direction: column; }
+  .arrangement-scroll { width: 100%; flex: none; max-height: 52dvh; }
+  .arrangement-editor { width: 100%; flex: auto; max-height: none; }
+}
+.arrangement-period-controls { flex:none; padding:0 10px 7px; }
+.arrangement-period-controls summary { cursor:pointer; font-size:13px; width:max-content; }
+.arrangement-period-controls form,.arrangement-period-controls li { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+.arrangement-period-controls form { margin-top:7px; }
+.arrangement-period-controls ol { display:grid; gap:4px; padding-left:0; list-style:none; max-height:180px; overflow:auto; }
