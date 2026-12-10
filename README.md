@@ -2,7 +2,7 @@
 
 给小说作者的本地大纲工具。用故事地铁图看人物线、暗线和交汇，用叙事线编排整理待写的场景，用伏笔工作表检查铺垫、发展和回收。
 
-**[在线体验](https://lilinze1998-lgtm.github.io/novel-outline-workspace/)** · **[Windows 使用包](https://github.com/lilinze1998-lgtm/novel-outline-workspace/releases/latest)**
+**[在线体验](https://adoujeisa.github.io/novel-outline-workspace/)** · **[Windows 使用包](https://github.com/adoujeisa/novel-outline-workspace/releases/download/v0.1.0/NovelOutlineWorkspace-v0.1.0-Windows-Start.zip)**
 
 在电脑浏览器打开即可使用。无需账号或单独配置数据库。第一次可以点「创建示例副本」，用虚构的《潮汐邮局》试操作，也可以直接新建空白小说。
 
